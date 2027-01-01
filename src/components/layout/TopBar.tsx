@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { Map, ClipboardEdit, Compass } from 'lucide-react'
+import { Map, ClipboardEdit } from 'lucide-react'
 import { cn } from '@/lib/cn'
 
 const ITEMS = [
@@ -13,9 +13,7 @@ export function TopBar() {
     <header className="sticky top-0 z-40 hidden border-b border-line bg-canvas/95 backdrop-blur-sm sm:block">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-3 lg:px-8">
         <NavLink to="/" className="group flex items-center gap-3 rounded-md">
-          <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-brand-900 text-white">
-            <Compass size={20} aria-hidden="true" />
-          </span>
+          <img src="/logo.svg" alt="" width={40} height={40} className="h-10 w-10" />
           <span>
             <span className="block text-base font-bold leading-tight text-ink group-hover:text-brand-800">Muntara</span>
             <span className="block text-xs text-muted">Muntinlupa service directory</span>
